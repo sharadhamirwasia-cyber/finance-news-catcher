@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Finance News Catcher</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <h1>Finance News Catcher</h1>
+      <p>Industry- and company-specific finance news with brief, impact, and future implication notes.</p>
+    </div>
+  </header>
+
+  <main class="page-content">
+    <section class="intro">
+      <h2>How this works</h2>
+      <p>This page shows a list of finance news articles with a short summary, why it matters, and what may happen next.</p>
+      <p>To connect it to live news later, add a news API key in <code>script.js</code> or use Google Apps Script for email summaries.</p>
+    </section>
+
+    <section class="articles-section">
+      <div class="section-header">
+        <h2>Latest articles</h2>
+      </div>
+
+      <div class="filter-section">
+        <div class="filter-row">
+          <div class="filter-group">
+            <label for="sectorSelect">Subsector</label>
+            <select id="sectorSelect">
+              <option value="All">All Finance</option>
+              <option value="Banking">Banking &amp; capital markets</option>
+              <option value="Insurance">Insurance</option>
+              <option value="AssetManagement">Asset &amp; wealth management</option>
+              <option value="PrivateEquity">Private equity</option>
+              <option value="Others">Others</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="companySelect">Company-specific</label>
+            <select id="companySelect">
+              <option value="">All companies</option>
+              <option value="AllLifeInsurance">All US life insurance</option>
+              <option value="Aflac">Aflac</option>
+              <option value="MetLife">MetLife</option>
+              <option value="Prudential Financial">Prudential Financial</option>
+              <option value="Lincoln Financial Group">Lincoln Financial Group</option>
+              <option value="Principal Financial">Principal Financial</option>
+              <option value="Unum Group">Unum Group</option>
+              <option value="The Hartford">The Hartford</option>
+              <option value="Globe Life">Globe Life</option>
+            </select>
+          </div>
+
+          <div class="filter-actions">
+            <button id="applyFiltersButton" class="secondary-button">Apply filters</button>
+            <button id="refreshButton">Refresh articles</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="articleList" class="article-list"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Built for daily finance news summaries. Open this file in a browser to view the page locally.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
